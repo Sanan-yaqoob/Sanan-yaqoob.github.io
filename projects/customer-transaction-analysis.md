@@ -176,11 +176,11 @@ The results were exported to `monthly_trends.csv` for further analysis and repor
 Matplotlib was used to generate three visualisations:
 
 1. Transaction Volume by Type
-![Transaction Volume by Type]([outputs/transaction_mix.png](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/transaction_mix.png))
+![Transaction Volume by Type](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/transaction_mix.png)
 2. Fee Revenue by Customer Segment
-![Fee Revenue by Customer Segment]([outputs/fee_revenue_by_segment.png](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/fee_revenue_by_segment.png))
+![Fee Revenue by Customer Segment](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/fee_revenue_by_segment.png)
 3. Customer Churn Rate by Failure Band
-![Customer Churn Rate by Failure Band]([outputs/churn_by_failure_band.png](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/churn_by_failure_band.png))
+![Customer Churn Rate by Failure Band](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/churn_by_failure_band.png)
 
 ### Analysis Summary
 
