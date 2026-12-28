@@ -16,7 +16,7 @@ An end-to-end data analytics project analysing 100,000 fictional banking transac
 
 **Tools:** Python, SQL, Pandas, NumPy and Power BI.
 
-[Project Details](projects/customer-transaction-analysis)
+[Project Details](projects/customer-transaction-analysis.md)
 
 ### 2. E-commerce Sales Analysis
 
