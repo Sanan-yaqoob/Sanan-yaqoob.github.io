@@ -277,10 +277,6 @@ The first stage of the investigation examined transaction volumes, transaction t
 - Transaction activity and fee revenue provide useful indicators of operational and financial performance.
 - The unusual transaction indicator identified 582 records for additional review.
 
-**Transaction Type Distribution**
-
-![Transaction Type Distribution](outputs/transaction_mix.png)
-
 The transaction mix visualisation provides an overview of how transaction activity is distributed across different transaction types.
 
 ### 6.2 Transaction Failure Analysis
@@ -322,10 +318,6 @@ Customers were grouped according to the number of failed transactions:
 | 3–5 failures | 1,078 | 136 | 12.62% |
 | 6+ failures | 42 | 13 | 30.95% |
 | **Total** | **5,000** | **447** | **8.94%** |
-
-**Churn Rate by Failed Transaction Group**
-
-![Churn by Failure Group](outputs/churn_by_failure_band.png)
 
 **Key Insight**
 
