@@ -365,7 +365,7 @@ The report contains three dashboard pages, each focusing on a different area of 
 
 ### Page 1 – Transaction Overview
 
-![Transaction Overview Dashboard](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/dashboard/Transaction%20Overview.png)
+<img width="880" height="440" alt="image" src="https://github.com/user-attachments/assets/93cc5ce7-728b-40f7-8cb1-dc3fee50cdd4" />
 
 This dashboard provides a high-level overview of transaction performance.
 
@@ -385,7 +385,7 @@ This dashboard provides a high-level overview of transaction performance.
 
 ### Page 2 – Transaction Failure Analysis
 
-![Transaction Failure Analysis Dashboard](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/dashboard/Transaction%20Failure%20Analysis.png)
+<img width="769" height="499" alt="image" src="https://github.com/user-attachments/assets/f2949ea8-0b4f-4d27-885f-62c372d1eca9" />
 
 This dashboard focuses specifically on unsuccessful transactions.
 
@@ -400,7 +400,7 @@ This dashboard focuses specifically on unsuccessful transactions.
 
 ### Page 3 – Customer Behaviour & Churn Analysis
 
-![Customer Behaviour & Churn Analysis Dashboard](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/dashboard/Customer%20Behaviour%20%26%20Churn%20Analysis.png)
+<img width="883" height="495" alt="image" src="https://github.com/user-attachments/assets/7c057ed9-132c-4123-8b2b-8eaf22ca0f82" />
 
 This dashboard investigates customer distribution, retention and churn behaviour.
 
