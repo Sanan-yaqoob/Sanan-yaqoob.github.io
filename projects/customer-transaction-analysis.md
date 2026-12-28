@@ -4,6 +4,7 @@ An end-to-end data analytics project investigating transaction performance, paym
 
 **Technologies:** Python | Pandas | NumPy | SQL | Power BI | DAX
 
+[View the source code on GitHub](https://github.com/Sanan-yaqoob/customer-transaction-analysis)
 ---
 
 ## 1. Project Overview
@@ -174,11 +175,11 @@ The results were exported to `monthly_trends.csv` for further analysis and repor
 Matplotlib was used to generate three visualisations:
 
 1. Transaction Volume by Type
-![Transaction Volume by Type](outputs/transaction_mix.png)
+![Transaction Volume by Type]([outputs/transaction_mix.png](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/transaction_mix.png))
 2. Fee Revenue by Customer Segment
-![Fee Revenue by Customer Segment](outputs/fee_revenue_by_segment.png)
+![Fee Revenue by Customer Segment]([outputs/fee_revenue_by_segment.png](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/fee_revenue_by_segment.png))
 3. Customer Churn Rate by Failure Band
-![Customer Churn Rate by Failure Band](outputs/churn_by_failure_band.png)
+![Customer Churn Rate by Failure Band]([outputs/churn_by_failure_band.png](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/outputs/churn_by_failure_band.png))
 
 ### Analysis Summary
 
@@ -369,7 +370,7 @@ The report contains three dashboard pages, each focusing on a different area of 
 
 ### Page 1 – Transaction Overview
 
-![Transaction Overview Dashboard](<dashboard/Transaction Overview.png>)
+![Transaction Overview Dashboard](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/dashboard/Transaction%20Overview.png)
 
 This dashboard provides a high-level overview of transaction performance.
 
@@ -389,7 +390,7 @@ This dashboard provides a high-level overview of transaction performance.
 
 ### Page 2 – Transaction Failure Analysis
 
-![Transaction Failure Analysis Dashboard](<dashboard/Transaction Failure Analysis.png>)
+![Transaction Failure Analysis Dashboard](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/dashboard/Transaction%20Failure%20Analysis.png)
 
 This dashboard focuses specifically on unsuccessful transactions.
 
@@ -404,7 +405,7 @@ This dashboard focuses specifically on unsuccessful transactions.
 
 ### Page 3 – Customer Behaviour & Churn Analysis
 
-![Customer Behaviour & Churn Analysis Dashboard](<dashboard/Customer Behaviour & Churn Analysis.png>)
+![Customer Behaviour & Churn Analysis Dashboard](https://github.com/Sanan-yaqoob/customer-transaction-analysis/blob/main/dashboard/Customer%20Behaviour%20%26%20Churn%20Analysis.png)
 
 This dashboard investigates customer distribution, retention and churn behaviour.
 
