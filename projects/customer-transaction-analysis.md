@@ -176,13 +176,13 @@ The results were exported to `monthly_trends.csv` for further analysis and repor
 Matplotlib was used to generate three visualisations:
 
 1. Transaction Volume by Type
-<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/f3ae5af1-5c97-433d-999a-5f13d3e3d0e3" />
+<img width="1024" height="568" alt="image" src="https://github.com/user-attachments/assets/f3ae5af1-5c97-433d-999a-5f13d3e3d0e3" />
 
 2. Fee Revenue by Customer Segment
-<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/5b275688-cf87-4e7d-8ee1-583bb49df21d" />
+<img width="1024" height="568" alt="image" src="https://github.com/user-attachments/assets/5b275688-cf87-4e7d-8ee1-583bb49df21d" />
 
 3. Customer Churn Rate by Failure Band
-<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/15bba0c5-eff4-4843-b566-09b8fdc8f152" />
+<img width="1024" height="568" alt="image" src="https://github.com/user-attachments/assets/15bba0c5-eff4-4843-b566-09b8fdc8f152" />
 
 ### Analysis Summary
 
@@ -365,7 +365,7 @@ The report contains three dashboard pages, each focusing on a different area of 
 
 ### Page 1 – Transaction Overview
 
-<img width="880" height="440" alt="image" src="https://github.com/user-attachments/assets/93cc5ce7-728b-40f7-8cb1-dc3fee50cdd4" />
+<img width="880" height="340" alt="image" src="https://github.com/user-attachments/assets/93cc5ce7-728b-40f7-8cb1-dc3fee50cdd4" />
 
 This dashboard provides a high-level overview of transaction performance.
 
@@ -385,7 +385,7 @@ This dashboard provides a high-level overview of transaction performance.
 
 ### Page 2 – Transaction Failure Analysis
 
-<img width="769" height="499" alt="image" src="https://github.com/user-attachments/assets/f2949ea8-0b4f-4d27-885f-62c372d1eca9" />
+<img width="769" height="399" alt="image" src="https://github.com/user-attachments/assets/f2949ea8-0b4f-4d27-885f-62c372d1eca9" />
 
 This dashboard focuses specifically on unsuccessful transactions.
 
@@ -400,7 +400,7 @@ This dashboard focuses specifically on unsuccessful transactions.
 
 ### Page 3 – Customer Behaviour & Churn Analysis
 
-<img width="883" height="495" alt="image" src="https://github.com/user-attachments/assets/7c057ed9-132c-4123-8b2b-8eaf22ca0f82" />
+<img width="883" height="395" alt="image" src="https://github.com/user-attachments/assets/7c057ed9-132c-4123-8b2b-8eaf22ca0f82" />
 
 This dashboard investigates customer distribution, retention and churn behaviour.
 
