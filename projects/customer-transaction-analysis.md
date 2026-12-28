@@ -5,6 +5,7 @@ An end-to-end data analytics project investigating transaction performance, paym
 **Technologies:** Python | Pandas | NumPy | SQL | Power BI | DAX
 
 [View the source code on GitHub](https://github.com/Sanan-yaqoob/customer-transaction-analysis)
+
 ---
 
 ## 1. Project Overview
