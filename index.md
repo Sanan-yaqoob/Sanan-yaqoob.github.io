@@ -10,7 +10,15 @@ I have an MSc in Data Science and a background in software development, I am bui
 
 ## Projects
 
-### 1. E-commerce Sales Analysis
+### 1. Customer Behaviour & Transaction Analysis
+
+An end-to-end data analytics project analysing 100,000 fictional banking transactions across 5,000 customers using Python, SQL and Power BI. The project explores transaction performance, payment failures, unusual activity and customer churn to identify actionable business insights and improve customer retention.
+
+**Tools:** Python, SQL, Pandas, NumPy and Power BI.
+
+[Project Details](projects/customer-transaction-analysis/)
+
+### 2. E-commerce Sales Analysis
 
 Analysed e-commerce order data to investigate revenue trends, state-level performance, product category performance, customer review scores, and delivery delays. Generated summary datasets and visualisations to communicate the findings.
 
@@ -18,7 +26,7 @@ Analysed e-commerce order data to investigate revenue trends, state-level perfor
 
 [Project Details](projects/ecommerce-sales-analysis/)
 
-### 2. Handwritten Signature Forgery Detection
+### 3. Handwritten Signature Forgery Detection
 
 Explored handwritten signature verification by extracting image features and comparing machine learning approaches to distinguish genuine signatures from possible forgeries.
 
@@ -26,7 +34,7 @@ Explored handwritten signature verification by extracting image features and com
 
 [Project Details](projects/signature-forgery-detection/)
 
-### 3. Python & SQL ETL Pipeline
+### 4. Python & SQL ETL Pipeline
 
 Built an ETL workflow to extract order data, clean and transform records, and load the processed data into a SQLite database. Used SQL queries to support further data analysis.
 
@@ -34,7 +42,7 @@ Built an ETL workflow to extract order data, clean and transform records, and lo
 
 [View Project on GitHub](https://github.com/Sanan-yaqoob/python-sql-etl-pipeline)
 
-### 4. VisionSafe AI — Driver Drowsiness Detection
+### 5. VisionSafe AI — Driver Drowsiness Detection
 
 Developed a computer vision project exploring facial landmarks and eye-related features to identify signs of potential driver drowsiness.
 
@@ -42,7 +50,7 @@ Developed a computer vision project exploring facial landmarks and eye-related f
 
 [View Project on GitHub](https://github.com/Sanan-yaqoob/Driver-Detection-System)
 
-### 5. Live Weather Dashboard
+### 6. Live Weather Dashboard
 
 Developed an interactive dashboard using live weather data from the Open-Meteo API. The dashboard displays current weather conditions, hourly temperature trends, precipitation probability, and a seven-day forecast.
 
